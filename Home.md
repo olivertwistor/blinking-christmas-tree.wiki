@@ -1,2 +1,1 @@
-# Blinking Christmas Tree
 * [[Releases]]
